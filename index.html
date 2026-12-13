@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>VL Automation · Deterministic Python Validation &amp; Reconciliation</title>
+<meta name="description" content="Read-only local Python pipelines for document validation and financial reconciliation. Interactive synthetic demos and Excel exception reports.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#112f45;--muted:#4e6678;--teal:#087264;--line:#d6e1e7;--bg:#f3f6f8;--mono:Consolas,"Courier New",monospace}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,Arial,sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line)}
+nav,main{width:min(1120px,92%);margin:auto}
+nav{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 0;font-size:14px}
+.brand{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:700;letter-spacing:-.4px;text-decoration:none;color:var(--ink)}
+.logo{width:32px;height:32px;flex-shrink:0}
+nav a.gh{font-weight:600;color:var(--ink);text-decoration:none}
+nav a.gh:hover{text-decoration:underline;text-underline-offset:4px}
+.hero{padding:40px 0 28px}
+.eyebrow{font:700 12px var(--mono);letter-spacing:1.1px;color:var(--teal);margin-bottom:10px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(28px,4vw,44px);letter-spacing:-.04em;line-height:1.12;max-width:24ch}
+.hero p{margin-top:12px;color:var(--muted);max-width:68ch;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:8px 0 28px}
+.card{display:flex;flex-direction:column;justify-content:space-between;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;text-decoration:none;color:inherit;transition:border-color .15s,box-shadow .15s,transform .15s}
+.card:hover{border-color:var(--teal);box-shadow:0 8px 22px rgba(17,47,69,.08);transform:translateY(-2px)}
+.card:focus-visible,a:focus-visible{outline:3px solid #1973d3;outline-offset:3px}
+.tag{display:inline-block;font:700 11px var(--mono);letter-spacing:.7px;text-transform:uppercase;color:var(--teal);background:#e1f6f1;border-radius:6px;padding:4px 8px;align-self:flex-start}
+.card h2{font-size:20px;letter-spacing:-.4px;margin-top:10px}
+.card p{color:var(--muted);font-size:14px;margin-top:6px}
+.go{font-size:14px;font-weight:700;color:var(--teal)}
+footer{background:#102e43;color:#fff;border-radius:15px;padding:24px 28px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:20px}
+footer h2{font-size:21px;letter-spacing:-.4px}
+footer p{color:#cfe0ea;font-size:14px;margin-top:4px;max-width:60ch}
+.actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.cta{display:inline-block;background:#83ecd2;color:#0a3542;font-weight:700;font-size:15px;padding:12px 18px;border-radius:9px;text-decoration:none;white-space:nowrap}
+.cta:hover{background:#aef7e6}
+.gh-foot{color:#fff;font-size:14px;font-weight:600;text-decoration:none}
+.gh-foot:hover{text-decoration:underline;text-underline-offset:4px}
+.note{font-size:13px;color:var(--muted);padding-bottom:32px}
+@media(max-width:720px){
+.hero{padding:26px 0 20px}
+.grid{grid-template-columns:1fr;gap:12px}
+.card{padding:18px}
+footer{padding:20px}
+.cta{width:100%;text-align:center}
+.actions{width:100%}
+}
+</style>
+</head>
+<body>
+<header>
+<nav aria-label="Primary">
+<a class="brand" href="https://github.com/vl-automation"><svg class="logo" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#12364b"/><path d="M7 11l8 15 14-17M19 27l9-11" stroke="#80efd2" stroke-width="3.5" fill="none"/></svg>VL Automation</a>
+<a class="gh" href="https://github.com/vl-automation" rel="noreferrer">GitHub Profile ↗</a>
+</nav>
+</header>
+<main>
+<section class="hero">
+<div class="eyebrow">READ-ONLY PYTHON PIPELINES &nbsp;/&nbsp; SYNTHETIC DEMOS</div>
+<h1>Deterministic Python Validation &amp; Reconciliation</h1>
+<p>Local Python validation tools that turn structured PDFs and CSV exports into repeatable Excel exception reports. Fixed-scope pilots, async written delivery, zero cloud uploads.</p>
+</section>
+<section class="grid" aria-label="Interactive demos">
+<a class="card" href="https://vl-automation.github.io/pdf-catalog-validator/">
+<div>
+<span class="tag">Order &amp; Catalog · Demo C</span>
+<h2>PDF Order vs Catalog Validator</h2>
+<p>Checks structured PDF line items against a master SKU price list and flags price, pack-size, dimension, unknown-SKU, and format errors in Excel.</p>
+</div>
+<span class="go">Open live demo ↗</span>
+</a>
+<a class="card" href="https://vl-automation.github.io/crypto-payout-reconciler/">
+<div>
+<span class="tag">Treasury &amp; Web3 · Demo B</span>
+<h2>Crypto Payout Reconciler</h2>
+<p>Compares payroll or invoice exports against on-chain transfers, isolating amount shortfalls, fee deltas, network/token/recipient mismatches, and duplicate hashes.</p>
+</div>
+<span class="go">Open live demo ↗</span>
+</a>
+<a class="card" href="https://vl-automation.github.io/ap-3way-match-validator/">
+<div>
+<span class="tag">Accounts Payable · Demo D</span>
+<h2>AP 3-Way Match Validator</h2>
+<p>Validates supplier invoices against purchase orders and goods receipts before ERP posting, flagging over-billing, price variances, missing GRNs, and duplicates.</p>
+</div>
+<span class="go">Open live demo ↗</span>
+</a>
+<a class="card" href="https://vl-automation.github.io/csv-import-check/">
+<div>
+<span class="tag">Browser-Only Tool</span>
+<h2>CSV Import Check for Koinly</h2>
+<p>Pre-import browser check for Universal CSV files: catches invalid dates, missing currencies, decimal format issues, column mismatches, and duplicate rows locally.</p>
+</div>
+<span class="go">Open live tool ↗</span>
+</a>
+</section>
+<footer>
+<div>
+<h2>Start with one format or one closed month</h2>
+<p>Send anonymized column headers or synthetic sample rows. No production credentials, wallet keys, or cloud data uploads required.</p>
+</div>
+<div class="actions">
+<a class="cta" href="mailto:fishvl858@gmail.com?subject=Validation%20pilot%20inquiry">Request a sample check ↗</a>
+<a class="gh-foot" href="https://github.com/vl-automation" rel="noreferrer">View GitHub ↗</a>
+</div>
+</footer>
+<p class="note">All demos use synthetic fixtures. Zero tracking scripts or external requests.</p>
+</main>
+</body>
+</html>
