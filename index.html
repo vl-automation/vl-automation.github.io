@@ -10,14 +10,14 @@
 <link rel="canonical" href="https://vl-automation.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="VL Automation · Deterministic Python Validation &amp; Reconciliation">
-<meta property="og:description" content="Explore four local browser tools for checking invoices, PDF orders, crypto payouts, and Universal CSV files. Zero uploads.">
+<meta property="og:description" content="Your CSV data is processed locally in your browser. The checkers do not upload your files or use third-party analytics. Hosted on GitHub Pages.">
 <meta property="og:url" content="https://vl-automation.github.io/">
 <meta property="og:image" content="https://vl-automation.github.io/og-preview.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="VL Automation · Deterministic Python Validation &amp; Reconciliation">
-<meta name="twitter:description" content="Explore four local browser tools for checking invoices, PDF orders, crypto payouts, and Universal CSV files. Zero uploads.">
+<meta name="twitter:description" content="Your CSV data is processed locally in your browser. The checkers do not upload your files or use third-party analytics. Hosted on GitHub Pages.">
 <meta name="twitter:image" content="https://vl-automation.github.io/og-preview.png">
 <style>
 *{box-sizing:border-box}
@@ -116,7 +116,7 @@ footer{padding:20px}
 <section class="hero">
 <div class="eyebrow">READ-ONLY PYTHON PIPELINES &nbsp;/&nbsp; 4 LOCAL BROWSER VALIDATORS</div>
 <h1>Deterministic Python Validation &amp; Reconciliation</h1>
-<p>Check orders, supplier invoices, payouts, and Universal CSV exports locally in your browser with zero uploads. Repeatable Excel exception reports delivered as fixed-scope Python scripts.</p>
+<p>Check orders, supplier invoices, payouts, and Universal CSV exports locally in your browser. Repeatable Excel exception reports delivered as fixed-scope Python scripts.</p>
 </section>
 <section class="grid" aria-label="Interactive demos">
 <a class="card" href="https://vl-automation.github.io/ap-3way-match-validator/">
@@ -131,7 +131,7 @@ footer{padding:20px}
 <div>
 <span class="tag">Order &amp; Catalog · Demo C</span>
 <h2>PDF Order vs Catalog Validator</h2>
-<p>Checks structured PDF orders and Order CSVs against a master SKU catalog, flagging price, pack-size, dimension, unknown-SKU, and format errors.</p>
+<p>Live demo: Compare Order CSV against Catalog CSV. Sample workflow: Structured PDF order and a separate example Excel report. No OCR.</p>
 </div>
 <span class="go">Open browser validator ↗</span>
 </a>
@@ -162,7 +162,7 @@ footer{padding:20px}
 <input class="sc-radio" type="radio" name="scenario" id="sc-csv">
 <div class="sc-tabs" role="tablist" aria-label="Data type selector">
 <label for="sc-ap">1. PO + GRN + Invoices<small>Odoo, NetSuite, Xero, BC</small></label>
-<label for="sc-pdf">2. PDF Orders vs Price List<small>SKU, pack size, unit price</small></label>
+<label for="sc-pdf">2. PDF Orders vs Price List<small>SKU, pack size, price basis</small></label>
 <label for="sc-pay">3. Crypto Payouts vs Wallet<small>Safe, DAO, Web3 treasury</small></label>
 <label for="sc-csv">4. Koinly Universal CSV<small>Pre-import header/date check</small></label>
 </div>
@@ -170,7 +170,7 @@ footer{padding:20px}
 <h3>Recommended tool: AP 3-Way Match Validator</h3>
 <div class="sc-grid">
 <div class="sc-box"><b>Inputs</b><p>3 read-only CSV exports: Purchase Orders, Goods Receipts (GRNs), and Supplier Invoices (comma, semicolon, or tab delimited).</p></div>
-<div class="sc-box"><b>Outputs</b><p>Browser exception table + downloadable CSV/Excel review queue flagging over-billing, price variance, missing GRNs, and duplicate bills.</p></div>
+<div class="sc-box"><b>Outputs</b><p>On-screen exceptions and CSV export; separate sample Excel workbook.</p></div>
 </div>
 <div class="sc-actions">
 <a class="btn-tool" href="https://vl-automation.github.io/ap-3way-match-validator/">Open 3-Way Match Validator ↗</a>
@@ -180,8 +180,8 @@ footer{padding:20px}
 <div class="sc-panel sc-pdf">
 <h3>Recommended tool: PDF Order vs Catalog Validator</h3>
 <div class="sc-grid">
-<div class="sc-box"><b>Inputs</b><p>Structured text PDF order (or Order CSV) plus a master SKU Catalog CSV containing product, size, pack quantity, and unit price.</p></div>
-<div class="sc-box"><b>Outputs</b><p>Excel workbook with Results &amp; Exceptions sheets + browser CSV checker highlighting pack-size, price, size, and unknown-SKU mismatches.</p></div>
+<div class="sc-box"><b>Inputs</b><p>Structured text PDF order (or Order CSV) plus a master SKU Catalog CSV containing product, size and pack quantity. Price on the same basis in both files (demo: USD per pack).</p></div>
+<div class="sc-box"><b>Outputs</b><p>The live checker flags differences in price, pack size and dimensions, plus unknown SKUs in two CSVs. The sample PDF workflow has a separate example Excel report. No OCR.</p></div>
 </div>
 <div class="sc-actions">
 <a class="btn-tool" href="https://vl-automation.github.io/pdf-catalog-validator/">Open PDF Catalog Validator ↗</a>
@@ -230,7 +230,7 @@ footer{padding:20px}
 <a class="gh-foot" href="https://github.com/vl-automation" rel="noreferrer">View GitHub ↗</a>
 </div>
 </footer>
-<p class="note">Demos and CSV validators run locally inside your browser tab on synthetic or local files. Zero uploads, zero external requests, zero tracking scripts.</p>
+<p class="note">Your CSV data is processed locally in your browser. The checkers do not upload your files or use third-party analytics. Hosted on GitHub Pages.</p>
 </main>
 </body>
 </html>
