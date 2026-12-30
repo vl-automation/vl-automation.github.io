@@ -49,7 +49,7 @@ section{padding:63px 0;border-bottom:1px solid var(--line)}
 table{border-collapse:collapse;width:100%;text-align:left;font-size:14px}th,td{padding:14px 20px;border-bottom:1px solid var(--line)}th{font:600 11px var(--mono);letter-spacing:1.1px;text-transform:uppercase;color:#9eb6c6;background:#12202b}
 td:not(:nth-child(2)){font-family:var(--mono)}td:first-child{color:var(--mint);white-space:nowrap}td:nth-child(2){font-weight:600}td:nth-child(3){color:#bfd3df}tbody tr:hover{background:#11232e}
 .fine{font-size:15px;line-height:1.65}.fine+p{margin-top:8px}.notice{color:var(--ink);border-left:3px solid var(--mint);padding-left:14px}.meta{overflow-wrap:anywhere}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(3,1fr);margin:26px 0 0}.cards{grid-template-columns:repeat(2,1fr)}article{display:flex;align-items:start;flex-direction:column;gap:14px;min-width:0;padding:26px;border-radius:12px;background:var(--panel);border:1px solid var(--line)}article p{font-size:15px}article a{color:var(--mint);font-weight:600;font-size:14px;margin-top:auto;padding-top:6px}article a:hover{text-decoration:underline}.featured{border-color:#347b71;background:linear-gradient(120deg,#11302f,#0e1d26)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(3,1fr);margin:26px 0 0}.cards{grid-template-columns:repeat(2,1fr)}.cards .commerce{grid-column:1/-1}article{display:flex;align-items:start;flex-direction:column;gap:14px;min-width:0;padding:26px;border-radius:12px;background:var(--panel);border:1px solid var(--line)}article p{font-size:15px}article a{color:var(--mint);font-weight:600;font-size:14px;margin-top:auto;padding-top:6px}article a:hover{text-decoration:underline}.featured{border-color:#347b71;background:linear-gradient(120deg,#11302f,#0e1d26)}
 #process article{border:0;border-radius:0;background:none;border-top:1px solid #345364;padding:22px 12px 0 0}
 #scope p{margin-top:16px;max-width:88ch}footer{padding:26px 0;color:var(--muted);font-size:14px}
 @media(max-width:970px){nav{gap:16px}.split{grid-template-columns:1.3fr 1fr}.split .btn{font-size:13px;padding:11px}.bio{font-size:15px}th,td{padding:12px 10px}.grid{gap:12px}article{padding:18px}.filters button{font-size:11px}#count{margin-left:0}}
@@ -71,7 +71,7 @@ table,tbody,td{display:block}thead{position:absolute;width:1px;height:1px;overfl
 <p class="lead">Independent Metallography &amp; Commercial Data Verification</p>
 <p class="bio">I combine industrial laboratory experience in steel metallography with Python and Excel automation to check EN 10204 3.1 MTCs, supplier invoices, catalogs and marketplace settlements.</p>
 <div class="actions"><a class="btn primary" href="#register">Explore Live MillCert Demo <span aria-hidden="true">↓</span></a><a class="btn" href="#process">Explore the method ↓</a></div>
-<div class="facts"><span>Remote</span><span>Async by Email</span><span>Static Excel Register</span><span>Zero ERP/Bank Access</span></div>
+<div class="facts"><span>Remote</span><span>Async by Email</span><span>Static Excel Register</span><span>Supplier Exports</span></div>
 </div>
 <figure><svg viewBox="0 0 560 420" role="img" aria-label="Illustrative steel coil with callouts for heat H-2606, grade 316L and reported molybdenum 1.85 percent" xmlns="http://www.w3.org/2000/svg">
 <defs>
@@ -141,7 +141,8 @@ table,tbody,td{display:block}thead{position:absolute;width:1px;height:1px;overfl
 <article class="featured"><div class="num">01 / Steel</div><h3>MillCert — Steel MTC (EN 10204 3.1) &amp; PO Verification</h3><p>Trace each heat to the order and packing list. Find differences in grade, dimensions, chemistry and mechanical results, with page references.</p><a href="#register">Explore the register ↗</a></article>
 <article><div class="num">02 / Accounts payable</div><h3>AP 3-Way Match &amp; Supplier Invoice Reconciliation</h3><p>Match invoice lines to purchase orders and receipts. Separate partial deliveries from quantity and price differences.</p><a href="https://vl-automation.github.io/ap-3way-match-validator/">Try invoice matching ↗</a></article>
 <article><div class="num">03 / Catalogs</div><h3>Supplier PDF Catalog &amp; Price-List Validator</h3><p>Compare pack sizes, units and prices. The browser demo accepts two CSVs. The same fields can be checked in text-based PDF and Excel price lists.</p><a href="https://vl-automation.github.io/pdf-catalog-validator/">Try catalog checks ↗</a></article>
-<article><div class="num">04 / Commerce</div><h3>Marketplace Settlement, Inventory (FBA/3PL) &amp; Product Master Data</h3><p>Trace Amazon, Shopify or TikTok Shop payouts to fees, refunds and deposits. Check inventory by SKU and location or flag duplicate variants.</p></article>
+<article><div class="num">04 / Data extraction</div><h3>Structured PDF-to-JSON/Sheets Validator</h3><p>Turn supplier PDFs into structured JSON or spreadsheet rows. Check totals, missing fields and duplicate entries against the source.</p><div class="row"><a href="https://vl-automation.github.io/pdf-to-json-validator/">Try PDF to JSON ↗</a> <a href="https://github.com/vl-automation/pdf-to-json-validator">View source ↗</a></div></article>
+<article class="commerce"><div class="num">05 / Commerce</div><h3>Marketplace Settlement, Inventory (FBA/3PL) &amp; Product Master Data</h3><p>Trace Amazon, Shopify or TikTok Shop payouts to fees, refunds and deposits. Check inventory by SKU and location or flag duplicate variants.</p></article>
 </div></div></section>
 <section id="process"><div class="wrap"><span class="label">03 / Process</span><h2>How It Works</h2><div class="grid">
 <article><span class="num">Step 01</span><h3>Identify the requirement</h3><p>Start with the order line, product form and specified edition. Record the required value, units and test conditions.</p></article>
@@ -149,14 +150,14 @@ table,tbody,td{display:block}thead{position:absolute;width:1px;height:1px;overfl
 <article><span class="num">Step 03</span><h3>Record the evidence</h3><p>In a static Excel register, pair each finding with its source page or row. Distinguish a conflicting value from missing evidence or a question for the reviewer.</p></article>
 </div></div></section>
 <section id="scope"><div class="wrap"><span class="label">04 / Scope</span><h2>Scope Boundaries &amp; Confidentiality</h2>
-<p><strong>Civilian / non-military industrial applications only</strong>. Each project requires counterparty and end-use checks. I exclude defense, sanctioned activities or parties, aviation, airport infrastructure and military shipyards.</p>
+<p><strong>Civilian industrial applications only</strong>. Each project requires counterparty and end-use checks. I also review the sector before accepting a project.</p>
 <p>No physical inspection, material release or structural sign-off. You receive the agreed report with contractual usage rights. Source code, scripts, libraries and methods stay with me.</p>
-<p>We agree on redaction, transfer and deletion dates before exchanging files. I need no ERP, bank or store access. This demo uses synthetic records and has no upload form or third-party analytics.</p>
+<p>We agree on redaction, transfer and deletion dates before exchanging files. I work from redacted exports without access to internal systems, bank accounts or stores. This demo uses synthetic records and has no upload form or third-party analytics.</p>
 <p>Recurring documentation support — agreed monthly batches of material certificates and discrepancy reports. Scope, volume, deliverables and deadlines confirmed separately for each period.</p>
 <p>Scope, turnaround, and commercial terms are provided upon request via fishvl858@gmail.com.</p>
 </div></section>
 </main>
-<footer class="wrap row"><span>VL Automation | MillCert</span><a href="#home">Back to top ↑</a></footer>
+<footer class="wrap row"><span>VL Automation | MillCert</span><a href="https://www.linkedin.com/in/vladimir-finichev-qa/">LinkedIn ↗</a><a href="#home">Back to top ↑</a></footer>
 <script>
 const rows = [...document.querySelectorAll('[data-result]')];
 const filters = [...document.querySelectorAll('[data-filter]')];
